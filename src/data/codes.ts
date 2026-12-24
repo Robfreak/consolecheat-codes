@@ -55,6 +55,62 @@ export function codeWorks(offer: Offer, code: StoreCode) {
 /** Public multi-redeem promo codes. No single-use wallet codes, no invented strings. */
 export const offers: Offer[] = [
   {
+    id: "spiderman-bnd-us",
+    kind: "avatar",
+    era: "2026",
+    images: ["/avatars/spiderman-us.webp"],
+    title: "Spider-Man: Brand New Day, Live TV",
+    added: "2026-12-16",
+    until: "2026-12-31",
+    summary: summaries["spiderman-bnd-us"],
+    source: {
+      name: "PlayStation Lifestyle",
+      url: "https://www.playstationlifestyle.net/2026/12/16/free-spider-man-ps5-avatar-download-codes-ps-store",
+    },
+    codes: [row("americas", "G8PH-C3BA-CXR2", phrases.usaOnly)],
+  },
+  {
+    id: "wrap-up-2026",
+    kind: "avatar",
+    era: "2026",
+    images: ["/avatars/wrap26.webp"],
+    title: "Wrap-Up 2026",
+    added: "2026-12-09",
+    until: "2027-01-08",
+    summary: summaries["wrap-up-2026"],
+    source: {
+      name: "hotukdeals",
+      url: "https://www.hotukdeals.com/deals/free-playstation-wrap-up-2026-avatar-5059824",
+    },
+    codes: [
+      row("americas", "B9C4-FDBK-2RDC"),
+      row("europe", "4GEA-C5E6-EKLM", phrases.alsoInAuNzMeAf),
+      row("japan", "NJ88-H339-B35A"),
+      row("korea", "HDCQ-HQJA-GN2X"),
+      row("asia", "NG54-XEGL-ERNX", phrases.restAsia),
+    ],
+  },
+  {
+    id: "jak-25",
+    kind: "avatar",
+    era: "2026",
+    images: ["/avatars/jak-1.webp", "/avatars/jak-2.webp", "/avatars/jak-3.webp", "/avatars/jak-4.webp"],
+    title: "Jak and Daxter 25",
+    added: "2026-12-04",
+    summary: summaries["jak-25"],
+    source: {
+      name: "Naughty Dog",
+      url: "https://www.naughtydog.com/blog/celebrating-25-years-of-jak-and-daxter",
+    },
+    codes: [
+      row("americas", "6NQJ-D9BK-239K"),
+      row("europe", "GPMK-Q5NL-9X6M", phrases.alsoAustralia),
+      row("japan", "3CRJ-NX6L-48TQ"),
+      row("korea", "CED9-2B2A-BTTH"),
+      row("asia", "XKFJ-KXEM-CMHM", phrases.restAsia),
+    ],
+  },
+  {
     id: "spiderman-bnd",
     kind: "avatar",
     era: "2026",
